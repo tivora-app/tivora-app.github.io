@@ -1,0 +1,16 @@
+:root { color-scheme: dark; --back: #0e1116; --panel: #151a21; --line: #2b333e; --ink: #f1efe9; --soft: #b2b8c1; --accent: #2e9bff; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--back); color: var(--ink); font: 17px/1.65 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+main, header, footer { width: min(720px, 100% - 40px); margin-inline: auto; }
+header { display: flex; align-items: center; gap: 14px; padding: 28px 0; }
+header img { width: 44px; height: 44px; }
+header a { color: var(--ink); text-decoration: none; font-size: 20px; font-weight: 600; }
+h1 { font-size: clamp(28px, 5vw, 38px); line-height: 1.2; margin: 24px 0 14px; text-wrap: balance; }
+h2 { font-size: 21px; margin: 38px 0 8px; }
+p, li { color: var(--soft); }
+li { margin: 6px 0; }
+strong { color: var(--ink); font-weight: 600; }
+a { color: var(--accent); }
+.lead { font-size: 19px; }
+.note { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 4px 20px; margin: 28px 0; }
+footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 22px 0 48px; display: flex; gap: 22px; flex-wrap: wrap; }
